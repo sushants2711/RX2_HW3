@@ -1,4 +1,4 @@
-# 📚 React Redux Library Management
+# 📚 React Redux Product Inventory Management System
 
 Welcome to my **React Redux-thunk Inventory Management** project!  
 This repository showcases my learning and implementation of **Redux**, **React-Redux**, **Redux-Thunk**, and **middleware logging** concepts — helping manage and track state effectively in a React application.
